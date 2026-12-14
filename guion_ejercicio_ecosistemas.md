@@ -74,7 +74,7 @@ Además de incluir un histograma, es fundamental describirlo. Es decir, analizar
 
 
 
-### 2.5. Dinámica demográfica de las especies que aportan estructura de cada ecosistema. OJO, AÚN NO HEMOS TRABAJADO EN ESTA PRÁCTICA
+### 2.5. Dinámica demográfica de las especies que aportan estructura de cada ecosistema. OJO, AÚN NO HEMOS TERMINADO ESTA PRÁCTICA
 
 La sección anterior nos permitió generar un histograma de frecuencias del tamaño/edad de los individuos de la población. Con esa información podemos inferir cómo se comportará el ecosistema a lo largo del tiempo, pero se trata de una fotografía fija de la dinámica poblacional. En esta práctica usamos Vensim para simular el comportamiento de la población en a lo largo del tiempo. En [este](https://raw.githack.com/aprendiendo-cosas/P_modelizacion_interacciones_ecologia_ccaa/2025_2026/guion_practica_modelizacion.html) guión puedes ver (Sección 7) cómo generar un modelo de dinámica poblacional de los distintos ecosistemas de Sierra Nevada. En el guión mencionado hay instrucciones específicas para cada tipo de ecosistema.
 
@@ -88,9 +88,9 @@ Después de conocer la estructura de la población más importante del ecosistem
 
 
 
-### 2.7. Funcionamiento de los ecosistemas. OJO, AÚN NO HEMOS TRABAJADO EN ESTA PRÁCTICA
+### 2.7. Funcionamiento de los ecosistemas. 
 
-Tras analizar algunos elementos estructurales, es el momento de conocer mejor cómo funciona el ecosistema. En concreto, trabajamos con la producción primaria, que es fácilmente cuantificable usando imágenes de satélite. Al final del guión correspondiente ([aquí](https://rawcdn.githack.com/aprendiendo-cosas/P_NDVI_ecologia_ccaa/2025_2026/guion_ndvi.html)) puedes ver con detalle lo que os recomendamos incluir sobre este aspecto. Lo resumimos aquí también:
+Tras analizar algunos elementos estructurales, es el momento de conocer mejor cómo funciona el ecosistema. En concreto, trabajamos con la producción primaria, que es fácilmente cuantificable usando imágenes de satélite. Al final del guión correspondiente ([aquí](https://rawcdn.githack.com/aprendiendo-cosas/P_NDVI_ecologia_ccaa/2026_2027/guion_ndvi.html)) puedes ver con detalle lo que os recomendamos incluir sobre este aspecto. Lo resumimos aquí también:
 
 + Valor promedio de la tendencia de NDVI para cada ecosistema. Se muestra como una tabla que tendrá un valor para cada ecosistema. Nos permitirá comparar si hay diferencias entre las tendencias de NDVI de distintos ecosistemas. Podremos contestar a preguntas de este tipo: ¿tienen los pastizales de alta montaña (por ejemplo) una tendencia más intensa hacia producir más biomasa que los encinares?
 + Valor promedio del NDVI para cada ecosistema. Esto nos dará información sobre la biomasa fotosintéticamente activa que hay en cada tipo de ecosistema. Podremos saber si, por ejemplo, los encinares tienen más biomasa que los bosques de ribera.
