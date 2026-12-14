@@ -135,7 +135,7 @@ Tendréis que escribir un documento que describa paso a paso cómo habéis gener
 + Mapa de distribución de especies dominantes de cada ecosistema.
 + Caracterización de la producción primaria de los ecosistemas mediante teledetección (NDVI). 
 
-La fecha de entrega límite para este documento es el **8 de diciembre de 2026** a las 23:59
+La fecha de entrega límite para este documento es el **18 de diciembre de 2026** a las 23:59
 
 El trabajo se calificará según la siguiente rúbrica:
 
